@@ -1,0 +1,4 @@
+Two-patch relative bounds with distinct strengths and mixed exterior: 50
+Depth-one bond integrals after exact cancellation: 576
+Adaptive Jensen estimates on a rational probability grid: 91
+All exact checks passed.
